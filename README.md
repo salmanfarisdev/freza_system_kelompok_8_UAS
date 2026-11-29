@@ -56,3 +56,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## FREZA SYSTEM
+
+Flexible Resource & E-book Access System dikembangkan oleh Kelompok 8. Kode aplikasi perpustakaan awal dibuat oleh **Waylend Yutani**. Salman menangani autentikasi, otorisasi, pengguna, dashboard, dan layout. Rizki menangani kategori, buku, dan anggota. Waylend menangani peminjaman dan pengembalian.
